@@ -273,18 +273,18 @@ export default function Home() {
   return (
     <>
       <Header />
-      <div className="pt-[100px]">
-        <div className="max-w-[1082px] mx-auto px-4">
-          <div className="py-20 flex gap-[30px]">
-            <div className="flex-1">
-              <h1 className="text-[67px] font-semibold leading-[normal] capitalize">
+      <div className="pt-[76px] md:pt-[88px] lg:pt-[100px]">
+        <div className="max-w-[1082px] mx-auto px-[30px] md:px-4">
+          <div className="py-10 md:py-12 xl:py-20 flex flex-col md:flex-row gap-10 md:gap-[30px]">
+            <div className="md:w-1/2">
+              <h1 className="text-[28px] md:text-4xl lg:text-6xl xl:text-[67px] font-semibold md:leading-[normal] capitalize">
                 Discover digital art & Collect NFTs
               </h1>
-              <p className="mt-5 text-[22px]">
+              <p className="mt-5 md:md:text-lg lg:text-xl xl:text-[22px]">
                 NFT marketplace UI created with Anima for Figma. Collect, buy
                 and sell art from more than 20k NFT artists.
               </p>
-              <ButtonPurple className="px-[50px] my-[30px]">
+              <ButtonPurple className="w-full md:w-auto h-[60px] md:h-auto justify-center px-10 lg:px-[50px] my-[30px]">
                 <svg
                   width="20"
                   height="20"
@@ -322,20 +322,22 @@ export default function Home() {
               <ul className="flex gap-[30px]">
                 {DiscoverList.map((data, i) => {
                   return (
-                    <li key={i} className="min-w-[150px]">
-                      <label className="font-['Space_Mono',monospace] text-[28px] font-bold">
+                    <li key={i} className="lg:min-w-[150px]">
+                      <label className="font-['Space_Mono',monospace] text-[22px] md:text-2xl lg:text-[28px] font-bold">
                         {data.discoverNum}
                       </label>
-                      <span className="block text-2xl">{data.discoverDis}</span>
+                      <span className="block md:text-xl lg:text-2xl">
+                        {data.discoverDis}
+                      </span>
                     </li>
                   );
                 })}
               </ul>
             </div>
-            <div className="flex-1 overflow-hidden">
+            <div className="md:w-1/2 overflow-hidden">
               <Image src={Banner} alt="Banner" className="rounded-t-[20px]" />
-              <div className="bg-[#3B3B3B] rounded-b-[20px] px-5 py-[22px]">
-                <h5 className="mb-2.5 text-[22px] leading-[31px] font-semibold">
+              <div className="bg-[#3B3B3B] rounded-b-[20px] p-4 lg:px-5 lg:py-[22px]">
+                <h5 className="mb-2.5 md:text-lg lg:text-xl xl:text-[22px] lg:leading-[31px] font-semibold">
                   Space Walking
                 </h5>
                 <div className="flex gap-3">
@@ -349,16 +351,16 @@ export default function Home() {
               </div>
             </div>
           </div>
-          <div className="py-20">
+          <div className="py-10 md:py-12 xl:py-20">
             <div className="">
-              <h3 className="text-[38px] font-semibold leading-[normal]">
+              <h3 className="text-[28px] md:text-3xl lg:text-[38px] font-semibold leading-[normal]">
                 Trending Collection
               </h3>
-              <p className="text-[22px] mt-2.5 capitalize">
+              <p className="md:text-lg lg:text-xl xl:text-[22px] mt-2.5 capitalize">
                 Checkout our weekly updated trending collection.
               </p>
             </div>
-            <div className="mt-[60px] grid grid-cols-3 gap-[30px]">
+            <div className="mt-10 md:mt-[60px] grid md:grid-cols-3 gap-5 lg:gap-[30px]">
               {TrendingCollection.map((data, i) => {
                 return (
                   <div key={i} className="flex-1">
@@ -369,7 +371,7 @@ export default function Home() {
                         className="w-full object-cover transform transition-transform duration-500 group-hover:scale-105"
                       />
                     </div>
-                    <ul className="flex gap-[15px] my-[15px]">
+                    <ul className="flex gap-2.5 lg:gap-[15px] my-[15px]">
                       <li className="flex-1">
                         <Image
                           src={data.trendingThumb1}
@@ -384,12 +386,12 @@ export default function Home() {
                           className="rounded-[20px]"
                         />
                       </li>
-                      <li className="flex-1 bg-[#A259FF] rounded-[20px] flex items-center justify-center font-['Space_Mono',monospace] text-[22px] font-bold">
+                      <li className="flex-1 bg-[#A259FF] rounded-[20px] flex items-center justify-center font-['Space_Mono',monospace] md:text-lg lg:text-xl xl:text-[22px] font-bold">
                         {data.trendingThumbNum}
                       </li>
                     </ul>
                     <div className="">
-                      <h5 className="text-[22px] font-semibold">
+                      <h5 className="md:text-lg lg:text-xl xl:text-[22px] font-semibold">
                         {data.trendingTitle}
                       </h5>
                       <div className="flex items-center gap-3 mt-2.5">
@@ -406,18 +408,18 @@ export default function Home() {
               })}
             </div>
           </div>
-          <div className="py-20">
-            <div className="flex items-end">
+          <div className="py-10 md:py-12 xl:py-20">
+            <div className="flex flex-col md:flex-row gap-5 md:gap-0 md:items-end">
               <div className="flex-1">
-                <h3 className="text-[38px] font-semibold leading-[normal]">
+                <h3 className="text-[28px] md:text-3xl lg:text-[38px] font-semibold leading-[normal]">
                   Top creators
                 </h3>
-                <p className="text-[22px] mt-2.5 capitalize">
+                <p className="md:text-lg lg:text-xl xl:text-[22px] mt-2.5 capitalize">
                   Checkout Top Rated Creators on the NFT Marketplace
                 </p>
               </div>
               <div className="flex-none">
-                <ButtonBorder className="px-[50px]">
+                <ButtonBorder className="w-full md:w-auto justify-center px-10 lg:px-[50px]">
                   <svg
                     width="20"
                     height="20"
@@ -454,42 +456,44 @@ export default function Home() {
                 </ButtonBorder>
               </div>
             </div>
-            <div className="grid grid-cols-4 mt-[60px] gap-[30px]">
+            <div className="grid md:grid-cols-3 lg:grid-cols-4 mt-10 md:mt-[60px] gap-5 lg:gap-[30px]">
               {TopCreators.map((data, i) => {
                 return (
                   <div
                     key={i}
-                    className="bg-[#3B3B3B] rounded-[20px] p-5 relative text-center"
+                    className="bg-[#3B3B3B] rounded-[20px] p-5 relative md:text-center flex items-center md:block gap-5"
                   >
-                    <div className="bg-[#2B2B2B] rounded-full w-[30px] aspect-square flex items-center justify-center text-[#858584] font-['Space_Mono',monospace] absolute left-5 top-[18px]">
+                    <div className="bg-[#2B2B2B] rounded-full w-[30px] aspect-square flex items-center justify-center text-[#858584] font-['Space_Mono',monospace] absolute left-3 md:left-5 top-3 md:top-[18px]">
                       {data.id}
                     </div>
                     <Image
                       src={data.creatorsPic}
                       alt="Top Creator"
-                      className="mx-auto rounded-full w-[120px] aspect-square"
+                      className="md:mx-auto rounded-full w-[60px] md:w-[100px] lg:w-[120px] aspect-square"
                     />
-                    <h5 className="mt-5 mb-[5px] text-[22px] font-semibold leading-[normal]">
-                      {data.creatorsTitle}
-                    </h5>
-                    <p className="flex justify-center gap-2.5">
-                      <span className="text-[#858584]">Total Sales:</span>
-                      <span className="font-['Space_Mono',monospace]">
-                        {data.creatorsSales}
-                      </span>
-                    </p>
+                    <div className="">
+                      <h5 className="md:mt-5 mb-[5px] text-[22px] md:text-lg lg:text-xl xl:text-[22px] font-semibold leading-[normal]">
+                        {data.creatorsTitle}
+                      </h5>
+                      <p className="flex justify-center gap-2.5">
+                        <span className="text-[#858584]">Total Sales:</span>
+                        <span className="font-['Space_Mono',monospace]">
+                          {data.creatorsSales}
+                        </span>
+                      </p>
+                    </div>
                   </div>
                 );
               })}
             </div>
           </div>
-          <div className="py-20">
+          <div className="py-10 md:py-12 xl:py-20">
             <div>
-              <h3 className="text-[38px] font-semibold leading-[normal]">
+              <h3 className="text-[28px] md:text-3xl lg:text-[38px] font-semibold leading-[normal]">
                 Browse Categories
               </h3>
             </div>
-            <div className="grid grid-cols-4 mt-[60px] gap-[30px]">
+            <div className="grid grid-cols-2 md:grid-cols-4 mt-10 md:mt-[60px] gap-5 lg:gap-[30px]">
               {BrowseCategories.map((data, i) => {
                 return (
                   <div key={i}>
@@ -505,7 +509,7 @@ export default function Home() {
                         className="w-[100px] aspect-square absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
                       />
                     </div>
-                    <div className="bg-[#3B3B3B] rounded-b-[20px] pt-5 pb-[25px] px-[30px] text-[22px] font-semibold leading-[normal]">
+                    <div className="bg-[#3B3B3B] rounded-b-[20px] p-4 lg:pt-5 lg:pb-[25px] lg:px-[30px] text-[15px] md:text-lg lg:text-xl xl:text-[22px] font-semibold leading-[normal]">
                       {data.categorieName}
                     </div>
                   </div>
@@ -513,18 +517,18 @@ export default function Home() {
               })}
             </div>
           </div>
-          <div className="py-20">
-            <div className="flex items-end">
+          <div className="py-10 md:py-12 xl:py-20">
+            <div className="flex flex-col md:flex-row gap-5 md:gap-0 md:items-end">
               <div className="flex-1">
-                <h3 className="text-[38px] font-semibold leading-[normal]">
+                <h3 className="text-[28px] md:text-3xl lg:text-[38px] font-semibold leading-[normal]">
                   Discover More NFTs
                 </h3>
-                <p className="text-[22px] mt-2.5 capitalize">
+                <p className="md:text-lg lg:text-xl xl:text-[22px] mt-2.5 capitalize">
                   Explore new trending NFTs
                 </p>
               </div>
               <div className="flex-none">
-                <ButtonBorder className="px-[50px]">
+                <ButtonBorder className="w-full md:w-auto justify-center px-10 lg:px-[50px]">
                   <svg
                     width="20"
                     height="20"
@@ -549,7 +553,7 @@ export default function Home() {
                 </ButtonBorder>
               </div>
             </div>
-            <div className="grid grid-cols-3 mt-[60px] gap-[30px]">
+            <div className="grid md:grid-cols-3 mt-10 md:mt-[60px] gap-5 lg:gap-[30px]">
               {DiscoverNFTs.map((data, i) => {
                 return (
                   <div key={i}>
@@ -560,8 +564,8 @@ export default function Home() {
                         className="w-full transform transition-transform duration-500 group-hover:scale-105"
                       />
                     </div>
-                    <div className="bg-[#3B3B3B] pt-5 pb-[25px] px-[30px]  rounded-b-[20px]">
-                      <h5 className="text-[22px] font-semibold">
+                    <div className="bg-[#3B3B3B] p-4 lg:pt-5 lg:pb-[25px] lg:px-[30px] rounded-b-[20px]">
+                      <h5 className="text-[22px] md:text-lg lg:text-xl xl:text-[22px] font-semibold">
                         {data.DiscoverNFTsTitle}
                       </h5>
                       <div className="flex gap-3 mt-[5px] mb-[25px]">
@@ -599,10 +603,10 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="bg-[url(/magic-mashrooms-bg.jpg)] bg-cover bg-center bg-no-repeat h-[640px]">
-          <div className="max-w-[1082px] mx-auto px-4 h-full">
-            <div className="h-full py-[60px] flex items-end">
-              <div className="flex-1">
+        <div className="bg-[url(/magic-mashrooms-bg.jpg)] bg-cover bg-center bg-no-repeat h-[600px] md:h-[640px]">
+          <div className="max-w-[1082px] mx-auto px-[30px] md:px-4 h-full">
+            <div className="h-full py-10 md:px-0 md:py-[60px] flex flex-col md:flex-row justify-end md:justify-start md:items-end">
+              <div className="md:flex-1 mb-5 md:mb-0">
                 <div className="inline-flex items-center gap-3 bg-[#3B3B3B] rounded-[20px] py-2.5 px-5">
                   <Image
                     src={TopCreatorsPic7}
@@ -611,10 +615,10 @@ export default function Home() {
                   />
                   <p>Shroomie</p>
                 </div>
-                <h2 className="text-[51px] font-semibold my-[30px]">
+                <h2 className="text-4xl lg:text-[51px] font-semibold my-[30px]">
                   Magic Mashrooms
                 </h2>
-                <button className="py-5 px-[50px] flex items-center gap-3 cursor-pointer bg-white text-[#2B2B2B] h-[60px] font-semibold rounded-[20px] leading-none transition">
+                <button className="py-3.5 lg:py-5 px-10 lg:px-[50px] flex items-center gap-3 cursor-pointer bg-white text-[#2B2B2B] lg:h-[60px] font-semibold rounded-[20px] leading-none transition">
                   <svg
                     width="20"
                     height="20"
@@ -644,60 +648,64 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="max-w-[1082px] mx-auto px-4">
-          <div className="py-20">
+        <div className="max-w-[1082px] mx-auto px-[30px] md:px-4">
+          <div className="py-10 md:py-12 xl:py-20">
             <div className="">
-              <h3 className="text-[38px] font-semibold leading-[normal] capitalize">
+              <h3 className="text-[28px] md:text-3xl lg:text-[38px] font-semibold leading-[normal] capitalize">
                 How it works
               </h3>
-              <p className="text-[22px] mt-2.5 capitalize">
+              <p className="md:text-lg lg:text-xl xl:text-[22px] mt-2.5 capitalize">
                 Find out how to get started
               </p>
             </div>
-            <div className="mt-12 grid grid-cols-3 gap-[30px]">
+            <div className="mt-10 md:mt-12 grid md:grid-cols-3 gap-5 lg:gap-[30px]">
               {HowItWorks.map((data, i) => {
                 return (
                   <div
                     key={i}
-                    className="bg-[#3B3B3B] pt-2.5 p-[30px] rounded-[20px] text-center"
+                    className="bg-[#3B3B3B] p-5 md:pt-2.5 md:p-4 lg:p-5 xl:p-[30px] rounded-[20px] md:text-center flex items-center gap-5 md:block"
                   >
                     <Image
                       src={data.HowItWorksPic}
                       alt="How It Works"
-                      className="mx-auto"
+                      className="md:mx-auto w-[100px] md:w-auto"
                     />
-                    <h5 className="mt-5 mb-2.5 text-[22px] font-semibold leading-[normal]">
-                      {data.HowItWorksTitle}
-                    </h5>
-                    <p>{data.HowItWorksDisc}</p>
+                    <div className="">
+                      <h5 className="md:mt-5 mb-2.5 md:text-lg lg:text-xl xl:text-[22px] font-semibold leading-[normal]">
+                        {data.HowItWorksTitle}
+                      </h5>
+                      <p className="text-xs md:text-sm lg:text-base">
+                        {data.HowItWorksDisc}
+                      </p>
+                    </div>
                   </div>
                 );
               })}
             </div>
           </div>
-          <div className="pt-10 pb-20">
-            <div className="bg-[#3B3B3B] p-[60px] rounded-[20px] flex items-center gap-20">
-              <div className="flex-1">
+          <div className="pt-10 pb-12 lg:pb-20">
+            <div className="md:bg-[#3B3B3B] md:p-10 lg:p-[60px] rounded-[20px] flex flex-col md:flex-row md:items-center gap-5 lg:gap-20">
+              <div className="md:w-1/2 lg:w-auto lg:flex-1">
                 <Image
                   src={JoinWeeklyDigest}
                   alt="Join our weekly digest"
                   className="rounded-[20px]"
                 />
               </div>
-              <div className="flex-1">
-                <h3 className="text-[38px] font-semibold capitalize">
+              <div className="md:w-1/2 lg:w-auto lg:flex-1">
+                <h3 className="text-[28px] lg:text-[38px] font-semibold capitalize">
                   Join our weekly digest
                 </h3>
-                <p className="text-[22px] mt-2.5 mb-10 capitalize">
+                <p className="lg:text-xl xl:text-[22px] mt-2.5 mb-10 capitalize">
                   Get exclusive promotions & updates straight to your inbox.
                 </p>
-                <div className="flex items-center bg-white rounded-[20px]">
+                <div className="flex flex-col lg:flex-row lg:items-center lg:bg-white rounded-[20px] gap-4 lg:gap-0">
                   <input
                     type="text"
                     placeholder="Enter your email here"
-                    className="flex-1 px-5 text-[#2B2B2B] outline-none placeholder:text-[#2B2B2B]"
+                    className="flex-1 py-3 lg:py-0 px-5 bg-white lg:bg-transparent rounded-[20px] lg:rounded-none text-[#2B2B2B] outline-none placeholder:text-[#2B2B2B]"
                   />
-                  <ButtonPurple className="px-10">
+                  <ButtonPurple className="px-6 lg:px-10 justify-center">
                     <svg
                       width="20"
                       height="20"

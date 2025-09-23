@@ -25,14 +25,14 @@ export default function Header() {
   const pathname = usePathname();
 
   return (
-    <div className="flex items-center justify-between px-[50px] py-5 fixed top-0 left-0 w-full z-10 bg-[#2B2B2B]">
+    <div className="flex items-center justify-between px-[30px] md:px-10 lg:px-[50px] py-[15px] md:py-5 fixed top-0 left-0 w-full z-10 bg-[#2B2B2B]">
       <div className="">
         <Link href={"/"}>
-          <Image src={Logo} alt="Logo" />
+          <Image src={Logo} alt="Logo" className="h-5 md:h-6 lg:h-8 w-auto" />
         </Link>
       </div>
       <div className="flex items-center">
-        <ul className="flex items-center gap-2.5 pr-2.5">
+        <ul className="hidden md:flex items-center gap-2.5 pr-2.5">
           {Menu.map((data, i) => {
             const isActive = pathname === data.menuLink;
             return (
@@ -41,7 +41,7 @@ export default function Header() {
                   href={data.menuLink}
                   className={`${
                     isActive ? "bg-[#A259FF]" : ""
-                  } font-semibold py-3 px-5 rounded-[20px] inline-block hover:bg-[#A259FF]`}
+                  } text-sm lg:text-base font-semibold p-2 lg:py-3 lg:px-5 rounded-[20px] inline-block hover:bg-[#A259FF]`}
                 >
                   {data.menuName}
                 </Link>
@@ -50,7 +50,7 @@ export default function Header() {
           })}
         </ul>
         <Link href="/contact">
-          <ButtonPurple className="px-[30px]">
+          <ButtonPurple className="px-5 lg:px-[30px]">
             <svg
               width="20"
               height="20"

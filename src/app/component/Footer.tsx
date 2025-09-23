@@ -8,14 +8,14 @@ import ButtonPurple from "./ButtonDark";
 export default function Footer() {
   return (
     <div className="bg-[#3B3B3B] pb-10">
-      <div className="max-w-[1082px] mx-auto px-4">
-        <div className="flex px-[31px] pt-10 pb-[30px]">
-          <div className="w-[328px]">
+      <div className="max-w-[1082px] mx-auto px-[30px] md:px-4">
+        <div className="flex flex-col lg:flex-row gap-[30px] lg:gap-0 pb-[30px] md:px-14 md:lg:px-[31px] pt-10 md:pb-12 lg:pb-[30px]">
+          <div className="lg:w-[328px]">
             <Link href="/">
-              <Image src={Logo} alt="logo" className="h-12 lg:h-auto w-auto" />
+              <Image src={Logo} alt="logo" className="" />
             </Link>
-            <p className="text-[#CCCCCC] mt-[30px] mb-5 leading-[normal]">
-              NFT marketplace UI created <br /> with Anima for Figma.
+            <p className="text-[#CCCCCC] mt-5 md:mt-[30px] mb-5 leading-[normal]">
+              NFT marketplace UI created <br className="hidden lg:block" /> with Anima for Figma.
             </p>
             <p className="text-[#CCCCCC] mb-[15px] leading-[normal]">
               Join our community
@@ -170,8 +170,8 @@ export default function Footer() {
               </li>
             </ul>
           </div>
-          <div className="w-60">
-            <h5 className="text-[22px] font-bold font-['Space_Mono',monospace] leading-[normal] mb-[25px]">
+          <div className="lg:w-60">
+            <h5 className="text-[22px] font-bold font-['Space_Mono',monospace] leading-[normal] mb-5 md:mb-[25px]">
               Explore
             </h5>
             <ul>
@@ -193,25 +193,25 @@ export default function Footer() {
             </ul>
           </div>
           <div className="flex-1">
-            <h5 className="text-[22px] font-bold font-['Space_Mono',monospace] leading-[normal] mb-[25px]">
+            <h5 className="text-[22px] font-bold font-['Space_Mono',monospace] leading-[normal] mb-5 md:mb-[25px]">
               Join our weekly digest
             </h5>
             <p className="text-[#CCCCCC] mb-5">
-              Get exclusive promotions & updates <br /> straight to your inbox.
+              Get exclusive promotions & updates <br className="hidden lg:block" /> straight to your inbox.
             </p>
-            <div className="flex items-center bg-white rounded-[20px]">
+            <div className="flex items-center bg-white rounded-[20px] md:w-[420px] lg:w-auto">
               <input
                 type="text"
                 placeholder="Enter your email here"
-                className="flex-1 px-5 text-[#2B2B2B] outline-none placeholder:text-[#2B2B2B]"
+                className="flex-1 px-3 md:px-5 text-sm md:text-base text-[#2B2B2B] outline-none placeholder:text-[#2B2B2B] w-[60%] md:w-auto"
               />
-              <ButtonPurple className="px-[50px] h-[60px]">
+              <ButtonPurple className="px-6 md:px-10 lg:px-[50px] h-12 md:h-[60px] w-[40%] md:w-auto">
                 Subscribe
               </ButtonPurple>
             </div>
           </div>
         </div>
-        <div className="border-t border-[#858584] pt-5 text-xs text-[#CCCCCC]">
+        <div className="border-t border-[#858584] pt-5 md:px-14 lg:px-0 text-xs text-[#CCCCCC]">
           Ⓒ NFT Market. Use this template freely.
         </div>
       </div>

@@ -37,7 +37,7 @@ export default function AuctionTimer() {
   const format = (num: number) => String(num).padStart(2, "0");
 
   return (
-    <div className="bg-[#3B3B3B]/50 rounded-[20px] p-[30px] font-['Space_Mono',monospace]">
+    <div className="bg-[#3B3B3B]/50 rounded-[20px] p-5 lg:p-[30px] font-['Space_Mono',monospace]">
       <p className="text-xs mb-2.5">Auction ends in:</p>
       <div className="flex gap-5">
         <div>
